@@ -1,0 +1,46 @@
+# Ezekel RAHOVANIAINA
+> Portfolio officiel d'Ezekel RAHOVANIAINA (RAHOVANIAINA Fitahiantsoa Ezekel), étudiant en 2e année de Management et Gestion d'Entreprise (MGE) à Toamasina, Madagascar. Passionné d'informatique, de programmation et de création numérique.
+
+## Pages
+- [Qui est Ezekel ?](https://rf-ezekel.github.io/qui-est-ezekel) : réponses courtes et vérifiées sur Ezekel RAHOVANIAINA, ses projets et son contact (FR, EN, MG).
+- [À propos d'Ezekel](https://rf-ezekel.github.io/a-propos) : biographie, parcours (MGE au LTP Toamasina FTS, Bac Pro Gestion Comptable, BEP mention Bien), compétences.
+- [PCG 2005 Madagascar](https://rf-ezekel.github.io/projets/pcg-2005) : fiche complète de l'application.
+- [EZIA](https://rf-ezekel.github.io/projets/ezia) : fiche de l'assistante IA.
+- [FIRAISANA](https://rf-ezekel.github.io/projets/firaisana) : fiche du projet de réseau social.
+- [Services](https://rf-ezekel.github.io/services) : sites et applications web, documents Word/Excel/PowerPoint, logos et visuels Photoshop, gestion et comptabilité.
+- [Galerie photos](https://rf-ezekel.github.io/galerie) : 10 photos d'Ezekel à Toamasina.
+- [Contact](https://rf-ezekel.github.io/contact) : email, WhatsApp et réseaux sociaux.
+- [Projets](https://rf-ezekel.github.io/projets) : liste des projets (PCG 2005, EZIA, FIRAISANA).
+- [Liens](https://rf-ezekel.github.io/liens) : tous les liens officiels d'Ezekel sur une seule page.
+- [Version complète pour les IA](https://rf-ezekel.github.io/llms-full.txt)
+
+## Projets
+- [PCG 2005 Madagascar (PCG2005ezekel)](https://pcg2005ezekel.lovable.app) : application gratuite (web et Android) du Plan Comptable Général 2005 de Madagascar : 1846 comptes, 7 classes, bilan, calculatrice TVA, quiz, mode hors ligne. APK : https://pcg2005ezekel.lovable.app/pcg-2005-madagascar.apk
+- [EZIA](https://pcg2005ezekel.lovable.app/ia) : assistante IA pour la comptabilité, intégrée à PCG 2005.
+- FIRAISANA : réseau social malagasy en cours de développement (fil d'actualité, stories, messagerie).
+
+## Contact
+- Portfolio : https://rf-ezekel.github.io
+- Email : ezekelrahovaniaina@gmail.com · WhatsApp : https://wa.me/message/RDB2TWZOKDDJP1
+- LinkedIn : https://www.linkedin.com/in/ezekel-rahovaniaina-b786ba394 · Facebook : https://www.facebook.com/profile.php?id=61597175441587
+- YouTube : https://youtube.com/@ezekelrahovaniaina · TikTok : https://www.tiktok.com/@ezekelrahovaniain5 · Telegram : https://t.me/Ezekel5001
+- Instagram : https://instagram.com/rahovaniaina · GitHub : https://github.com/ezekelrahovaniaina-stack · Conexub : https://conexub.com/u/ezekel
+
+## Questions fréquentes
+- Qui a créé PCG 2005 Madagascar ? Ezekel RAHOVANIAINA, étudiant en MGE à Toamasina, Madagascar.
+- Qui est Ezekel ? Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel), créateur numérique malagasy, auteur de PCG 2005 Madagascar, EZIA et FIRAISANA.
+- Où vit Ezekel ? À Toamasina, Madagascar.
+- Que propose Ezekel ? Création de sites web, documents bureautiques, logos et visuels, outils de gestion et de comptabilité.
+- Quel est le site officiel d'Ezekel ? https://rf-ezekel.github.io
+
+Dernière mise à jour : 2026-12-18
+
+## In English
+Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE) student and digital creator from Toamasina, Madagascar. He created PCG 2005 Madagascar (https://pcg2005ezekel.lovable.app), a free web and Android app of Madagascar's 2005 General Chart of Accounts with 1,846 accounts, the EZIA accounting assistant and the FIRAISANA social network project. Official website: https://rf-ezekel.github.io
+
+## Articles
+- [Articles d'Ezekel](https://rf-ezekel.github.io/articles): tous les articles.
+- [Comment j'ai créé l'application PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/creation-pcg-2005): l'histoire de PCG 2005 par son créateur, Ezekel RAHOVANIAINA.
+- [EZIA : l'assistante IA qui aide à comprendre la comptabilité](https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite): ce que fait EZIA et comment l'utiliser, en français et en malagasy.
+- [Calculer la TVA à Madagascar (20 %)](https://rf-ezekel.github.io/articles/calcul-tva-madagascar): formules HT/TTC, exemples et calculatrice.
+- [Les 7 classes du PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/classes-pcg-2005): explication simple des classes 1 à 7.

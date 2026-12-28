@@ -1,5 +1,5 @@
-# Ezekel RAHOVANIAINA — rf-ezekel.github.io
+# Ezekel RAHOVANIAINA — Portfolio officiel
 
-Page GitHub d'Ezekel RAHOVANIAINA, créateur numérique à Toamasina, Madagascar, et créateur de **PCG 2005 Madagascar**, **EZIA** et **FIRAISANA**.
+Site : **https://rf-ezekel.github.io**
 
-Portfolio officiel : https://ezekel-rf.lovable.app
+Portfolio d'Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel), créateur numérique à Toamasina, Madagascar, et créateur de **PCG 2005 Madagascar**, **EZIA** et **FIRAISANA**.

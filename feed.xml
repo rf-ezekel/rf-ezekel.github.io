@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Nouveautés — Ezekel RAHOVANIAINA</title>
+    <link>https://rf-ezekel.github.io/</link>
+    <atom:link href="https://rf-ezekel.github.io/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Les dernières mises à jour du portfolio d'Ezekel RAHOVANIAINA, créateur numérique à Toamasina, Madagascar.</description>
+    <language>fr</language>
+    <lastBuildDate>Tue, 22 Dec 2026 10:00:00 +0300</lastBuildDate>
+    <item>
+      <title>EZIA : l'assistante IA qui aide à comprendre la comptabilité</title>
+      <link>https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite</guid>
+      <pubDate>Tue, 22 Dec 2026 10:00:00 +0300</pubDate>
+      <description>Ce que fait EZIA, l'assistante intelligente intégrée à PCG 2005 Madagascar, par Ezekel RAHOVANIAINA.</description>
+    </item>
+    <item>
+      <title>Calculer la TVA à Madagascar (20 %) : HT, TVA et TTC</title>
+      <link>https://rf-ezekel.github.io/articles/calcul-tva-madagascar</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/calcul-tva-madagascar</guid>
+      <pubDate>Mon, 21 Dec 2026 17:00:00 +0300</pubDate>
+      <description>Formules HT/TTC, exemples et calculatrice TVA gratuite, par Ezekel RAHOVANIAINA.</description>
+    </item>
+    <item>
+      <title>Les 7 classes de comptes du PCG 2005 Madagascar, expliquées simplement</title>
+      <link>https://rf-ezekel.github.io/articles/classes-pcg-2005</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/classes-pcg-2005</guid>
+      <pubDate>Mon, 21 Dec 2026 16:00:00 +0300</pubDate>
+      <description>Résumé clair des 7 classes du Plan Comptable Général 2005 de Madagascar, par Ezekel RAHOVANIAINA.</description>
+    </item>
+    <item>
+      <title>Comment j'ai créé l'application PCG 2005 Madagascar</title>
+      <link>https://rf-ezekel.github.io/articles/creation-pcg-2005</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/creation-pcg-2005</guid>
+      <pubDate>Mon, 21 Dec 2026 15:00:00 +0300</pubDate>
+      <description>Pourquoi et comment Ezekel RAHOVANIAINA a créé PCG 2005 Madagascar.</description>
+    </item>
+    <item>
+      <title>Nouvelle page : Qui est Ezekel ?</title>
+      <link>https://rf-ezekel.github.io/qui-est-ezekel</link>
+      <guid isPermaLink="false">ezekel-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 +0300</pubDate>
+      <description>Réponses courtes sur Ezekel RAHOVANIAINA, créateur de PCG 2005 Madagascar, EZIA et FIRAISANA, et nouveau bandeau d'icônes.</description>
+    </item>
+    <item>
+      <title>Nouvelle version du portfolio</title>
+      <link>https://rf-ezekel.github.io/#nouveautes</link>
+      <guid isPermaLink="false">ezekel-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 20:00:00 +0300</pubDate>
+      <description>Services, méthode de travail, nouvelles pages (Services, Galerie, Contact) et design plus moderne.</description>
+    </item>
+    <item>
+      <title>Pages dédiées : À propos, PCG 2005, EZIA et FIRAISANA</title>
+      <link>https://rf-ezekel.github.io/a-propos</link>
+      <guid isPermaLink="false">ezekel-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0300</pubDate>
+      <description>Chaque projet d'Ezekel RAHOVANIAINA a maintenant sa propre page.</description>
+    </item>
+    <item>
+      <title>Galerie photos et reel vidéo</title>
+      <link>https://rf-ezekel.github.io/galerie</link>
+      <guid isPermaLink="false">ezekel-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 10:00:00 +0300</pubDate>
+      <description>Une galerie de 10 photos à faire défiler et un reel vidéo de 21 secondes.</description>
+    </item>
+    <item>
+      <title>Mise en ligne du portfolio</title>
+      <link>https://rf-ezekel.github.io/</link>
+      <guid isPermaLink="false">ezekel-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 10:00:00 +0300</pubDate>
+      <description>Le portfolio officiel d'Ezekel RAHOVANIAINA est en ligne.</description>
+    </item>
+  </channel>
+</rss>

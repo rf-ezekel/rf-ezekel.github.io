@@ -1,0 +1,75 @@
+# Ezekel RAHOVANIAINA — fiche complète
+
+Site officiel : https://rf-ezekel.github.io
+Nom complet : RAHOVANIAINA Fitahiantsoa Ezekel (dit « Ezekel », pseudonyme Ezekel5001)
+Lieu : Toamasina, Madagascar
+Langues : français, malagasy
+Dernière mise à jour : 2026-12-18
+Page questions-réponses : https://rf-ezekel.github.io/qui-est-ezekel
+
+## Qui est Ezekel ?
+Ezekel RAHOVANIAINA est étudiant en deuxième année de Management et Gestion d'Entreprise (MGE) au Lycée Technique et Professionnel de Toamasina (FTS). Rigoureux, curieux et motivé, il s'intéresse à l'informatique, à la programmation et à la création numérique. Il apprend en pratiquant : il conçoit ses propres projets, expérimente de nouveaux outils, teste, corrige et améliore ses réalisations.
+
+## Expérience
+- Stage chez SAMBOSERIE à Foulpointe (13 juillet – 30 septembre 2026) : caissier puis assistant du chef de projet. Tenue de caisse, suivi quotidien des recettes, suivi comptable, versements Mobile Money, approvisionnement au marché, distribution des produits aux revendeurs et gestion autonome de l'activité (18–23 août 2026).
+
+## Formation
+- 2025 – en cours : MGE (Management et Gestion d'Entreprise), Lycée Technique et Professionnel de Toamasina (FTS).
+- 2024 – 2025 : Baccalauréat professionnel, spécialité Gestion comptable et informatique bureautique.
+- 2024 – 2025 : BEP technique et professionnel, mention Bien (gestion, comptabilité, informatique bureautique).
+- 2021 – 2022 : BEPC technique, CEG Mangarano.
+- 2018 – 2019 : CEPE, École Privée Espérance.
+- Formation complémentaire en informatique chez Fijery Hafa : Microsoft Word, Excel, Publisher, PowerPoint, Internet et outils informatiques.
+
+## Compétences
+- Gestion et comptabilité : gestion de caisse, PCG 2005, suivi des recettes.
+- Informatique et bureautique : Word, Excel, PowerPoint, outils numériques.
+- Programmation et création : HTML et JavaScript, Adobe Photoshop.
+- Marketing digital et qualités : réseaux sociaux, organisation et autonomie.
+
+## Projets
+1. PCG 2005 Madagascar — https://pcg2005ezekel.lovable.app
+   Application gratuite (web et Android) dédiée au Plan Comptable Général 2005 de Madagascar : 1846 comptes répartis en 7 classes, recherche vocale, bilan interactif, calculatrice TVA, quiz d'apprentissage, mode hors ligne.
+   APK Android : https://pcg2005ezekel.lovable.app/pcg-2005-madagascar.apk
+   Fiche : https://rf-ezekel.github.io/projets/pcg-2005
+2. EZIA — https://pcg2005ezekel.lovable.app/ia
+   Assistante intelligente intégrée à PCG 2005 : explique les notions comptables, analyse des documents et génère des exercices corrigés.
+   Fiche : https://rf-ezekel.github.io/projets/ezia
+3. FIRAISANA — en développement
+   Réseau social malagasy : profils, fil d'actualité, stories, messagerie et notifications.
+   Fiche : https://rf-ezekel.github.io/projets/firaisana
+
+## Services proposés
+- Sites et applications web pensés pour le téléphone.
+- Documents professionnels : Word, Excel, PowerPoint, Publisher.
+- Logos, retouches photo et visuels avec Photoshop.
+- Outils de gestion et de comptabilité autour du PCG 2005.
+Page : https://rf-ezekel.github.io/services
+
+## Vision
+« Apprendre, créer, améliorer et innover : telle est ma vision. » Ezekel souhaite devenir expert en informatique et développer des solutions numériques innovantes.
+
+Citation : « Le savoir n'a de valeur que lorsqu'il est partagé. J'espère que cette application aidera des centaines d'étudiants et de professionnels à mieux maîtriser le PCG 2005. »
+
+## Contact
+- Email : ezekelrahovaniaina@gmail.com (aussi rahovaniainaezekel@gmail.com)
+- WhatsApp : https://wa.me/message/RDB2TWZOKDDJP1
+- Telegram : https://t.me/Ezekel5001
+- LinkedIn : https://www.linkedin.com/in/ezekel-rahovaniaina-b786ba394
+- Facebook : https://www.facebook.com/profile.php?id=61597175441587
+- YouTube : https://youtube.com/@ezekelrahovaniaina
+- TikTok : https://www.tiktok.com/@ezekelrahovaniain5
+- Instagram : https://instagram.com/rahovaniaina
+- GitHub : https://github.com/ezekelrahovaniaina-stack
+- Conexub : https://conexub.com/u/ezekel
+- Page contact : https://rf-ezekel.github.io/contact
+
+## In English
+Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE) student and digital creator from Toamasina, Madagascar. He created PCG 2005 Madagascar (https://pcg2005ezekel.lovable.app), a free web and Android app of Madagascar's 2005 General Chart of Accounts with 1,846 accounts, the EZIA accounting assistant and the FIRAISANA social network project. Official website: https://rf-ezekel.github.io
+
+## Articles
+- [Articles d'Ezekel](https://rf-ezekel.github.io/articles): tous les articles.
+- [Comment j'ai créé l'application PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/creation-pcg-2005): l'histoire de PCG 2005 par son créateur, Ezekel RAHOVANIAINA.
+- [EZIA : l'assistante IA qui aide à comprendre la comptabilité](https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite): ce que fait EZIA et comment l'utiliser, en français et en malagasy.
+- [Calculer la TVA à Madagascar (20 %)](https://rf-ezekel.github.io/articles/calcul-tva-madagascar): formules HT/TTC, exemples et calculatrice.
+- [Les 7 classes du PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/classes-pcg-2005): explication simple des classes 1 à 7.

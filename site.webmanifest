@@ -1,0 +1,25 @@
+{
+  "name": "Ezekel RAHOVANIAINA — Portfolio",
+  "short_name": "Ezekel",
+  "description": "Portfolio d'Ezekel RAHOVANIAINA, créateur numérique à Toamasina, Madagascar : PCG 2005, EZIA, FIRAISANA.",
+  "lang": "fr",
+  "dir": "ltr",
+  "id": "/",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#05070b",
+  "background_color": "#05070b",
+  "categories": ["portfolio", "education", "productivity"],
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Projets", "url": "/#projects", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "PCG 2005", "url": "/projets/pcg-2005", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Contact", "url": "/contact", "icons": [{ "src": "/icon-192.png", "sizes": "192x192" }] }
+  ]
+}
