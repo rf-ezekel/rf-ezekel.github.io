@@ -1,0 +1,7 @@
+/* Fanatsarana 29 déc. 2026 : feo velona, aura portrait, fotoana sisa */
+.speak-button.is-live .speak-bars i{animation:none!important;opacity:1;transition:height .08s linear;height:calc(4px + var(--bar,0) * 10px)}
+.speak-time{display:inline-block;margin:18px 0 0 10px;font:600 .8rem/1 "Space Grotesk",Inter,sans-serif;color:var(--accent);opacity:0;transform:translateY(4px);transition:opacity .3s,transform .3s;vertical-align:middle;font-variant-numeric:tabular-nums}
+.speak-time.is-on{opacity:.9;transform:none}
+[data-voice-aura]{transition:box-shadow .12s linear,filter .3s}
+html.voice-on [data-voice-aura]{box-shadow:0 0 calc(14px + var(--voice,0) * 46px) calc(var(--voice,0) * 10px) rgba(var(--accent-rgb,0,229,255),.5);filter:saturate(1.08)}
+@media (prefers-reduced-motion: reduce){html.voice-on [data-voice-aura]{box-shadow:0 0 18px rgba(var(--accent-rgb,0,229,255),.4)}}

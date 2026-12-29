@@ -33,7 +33,7 @@
 - Que propose Ezekel ? Création de sites web, documents bureautiques, logos et visuels, outils de gestion et de comptabilité.
 - Quel est le site officiel d'Ezekel ? https://rf-ezekel.github.io
 
-Dernière mise à jour : 2026-12-18
+Dernière mise à jour : 2026-12-29
 
 ## In English
 Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE) student and digital creator from Toamasina, Madagascar. He created PCG 2005 Madagascar (https://pcg2005ezekel.lovable.app), a free web and Android app of Madagascar's 2005 General Chart of Accounts with 1,846 accounts, the EZIA accounting assistant and the FIRAISANA social network project. Official website: https://rf-ezekel.github.io
@@ -44,3 +44,8 @@ Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE
 - [EZIA : l'assistante IA qui aide à comprendre la comptabilité](https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite): ce que fait EZIA et comment l'utiliser, en français et en malagasy.
 - [Calculer la TVA à Madagascar (20 %)](https://rf-ezekel.github.io/articles/calcul-tva-madagascar): formules HT/TTC, exemples et calculatrice.
 - [Les 7 classes du PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/classes-pcg-2005): explication simple des classes 1 à 7.
+
+## Présentation audio
+- [Présentation d'Ezekel, lue par sa voix (22 s)](https://rf-ezekel.github.io/audio/presentation-ezekel.mp3)
+- Site officiel : https://rf-ezekel.github.io (miroir : https://ezekel-rf.lovable.app)
+- GitHub : https://github.com/rf-ezekel
