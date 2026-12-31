@@ -5,3 +5,35 @@
 [data-voice-aura]{transition:box-shadow .12s linear,filter .3s}
 html.voice-on [data-voice-aura]{box-shadow:0 0 calc(14px + var(--voice,0) * 46px) calc(var(--voice,0) * 10px) rgba(var(--accent-rgb,0,229,255),.5);filter:saturate(1.08)}
 @media (prefers-reduced-motion: reduce){html.voice-on [data-voice-aura]{box-shadow:0 0 18px rgba(var(--accent-rgb,0,229,255),.4)}}
+
+/* Fanatsarana 31 déc. 2026 */
+/* Toast */
+.ez-toast{position:fixed;left:50%;bottom:max(84px,calc(env(safe-area-inset-bottom) + 84px));z-index:90;transform:translate(-50%,12px);opacity:0;pointer-events:none;padding:10px 16px;border-radius:999px;font:600 .85rem/1.2 Inter,sans-serif;color:#041018;background:var(--accent,#00e5ff);box-shadow:0 10px 30px rgba(0,0,0,.35);transition:opacity .25s,transform .25s}
+.ez-toast.is-on{opacity:1;transform:translate(-50%,0)}
+/* Bokotra mamirapiratra */
+.seo-btn{position:relative;overflow:hidden;isolation:isolate}
+.seo-btn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.45) 50%,transparent 70%);transform:translateX(-120%);transition:transform .7s ease}
+.seo-btn:hover::after,.seo-btn:focus-visible::after{transform:translateX(120%)}
+.seo-btn:hover{box-shadow:0 8px 26px rgba(var(--accent-rgb,0,229,255),.35)}
+/* Cartes: hazavana manaraka ny rantsantanana */
+.article-card,.home-article{position:relative}
+.article-card::before,.home-article::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(var(--accent-rgb,0,229,255),.14),transparent 60%)}
+.article-card:hover::before,.home-article:hover::before{opacity:1}
+.ez-new{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:999px;font:700 .68rem/1.4 Inter,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:#041018;background:linear-gradient(90deg,var(--accent,#00e5ff),var(--purple,#a78bfa));vertical-align:middle}
+/* Rohy ivelany */
+.seo-body a.ez-ext::after{content:"↗";display:inline-block;margin-left:2px;font-size:.8em;opacity:.7;transition:transform .2s}
+.seo-body a.ez-ext:hover::after{transform:translate(2px,-2px)}
+/* Sary miseho moramora */
+img.ez-fade{opacity:0;transform:scale(1.015);transition:opacity .6s ease,transform .8s ease}
+img.ez-fade.is-loaded{opacity:1;transform:none}
+/* Bulle citation */
+.ez-quote{position:absolute;z-index:80;display:flex;gap:4px;padding:4px;border-radius:12px;background:#0b1118;border:1px solid rgba(var(--accent-rgb,0,229,255),.4);box-shadow:0 10px 30px rgba(0,0,0,.4);transform:translate(-50%,-100%) translateY(-8px);animation:ez-pop .18s ease both}
+.ez-quote button{border:0;border-radius:8px;padding:7px 10px;background:transparent;color:var(--accent,#00e5ff);font:600 .8rem/1 Inter,sans-serif;cursor:pointer}
+.ez-quote button:hover,.ez-quote button:focus-visible{background:rgba(var(--accent-rgb,0,229,255),.12)}
+@keyframes ez-pop{from{opacity:0;transform:translate(-50%,-100%) translateY(0) scale(.92)}}
+/* Pejy statika: bar de progression */
+html[data-static] .seo-progress{display:block;transform:scaleX(var(--ez-p,0));animation:none}
+/* Fiarovana: finday malemy sy tsy mila mouvement */
+html[data-perf=low] .seo-btn::after,html[data-perf=low] .article-card::before,html[data-perf=low] .home-article::before{display:none}
+html[data-perf=low] img.ez-fade{opacity:1;transform:none;transition:none}
+@media (prefers-reduced-motion: reduce){.seo-btn::after{display:none}img.ez-fade{opacity:1;transform:none;transition:none}.ez-quote{animation:none}.ez-toast{transition:none}}

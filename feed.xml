@@ -6,7 +6,14 @@
     <atom:link href="https://rf-ezekel.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Les dernières mises à jour du portfolio d'Ezekel RAHOVANIAINA, créateur numérique à Toamasina, Madagascar.</description>
     <language>fr</language>
-    <lastBuildDate>Tue, 22 Dec 2026 10:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 17:00:00 +0300</lastBuildDate>
+    <item>
+      <title>Mon année 2026 : PCG 2005, EZIA, FIRAISANA et mon stage</title>
+      <link>https://rf-ezekel.github.io/articles/annee-2026-ezekel</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/annee-2026-ezekel</guid>
+      <pubDate>Thu, 31 Dec 2026 17:00:00 +0300</pubDate>
+      <description>Le bilan 2026 d'Ezekel RAHOVANIAINA : PCG 2005 Madagascar, EZIA, FIRAISANA et son stage chez SAMBOSERIE à Foulpointe.</description>
+    </item>
     <item>
       <title>EZIA : l'assistante IA qui aide à comprendre la comptabilité</title>
       <link>https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite</link>
