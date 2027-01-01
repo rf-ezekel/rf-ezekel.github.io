@@ -175,3 +175,22 @@
   function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,120)}else setTimeout(w,100)})()}
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
 })();
+
+/* Fanatsarana 1er janv. 2027 (andiany 2) */
+(function(){
+  var d=document,root=d.documentElement,APK='/articles/installer-pcg-2005-android';
+  function boot(){
+    /* Rohy mankany amin'ny guide APK ao amin'ny pejy PCG */
+    if(/^\/(projets\/pcg-2005|articles\/creation-pcg-2005|articles\/classes-pcg-2005|articles\/calcul-tva-madagascar)\/?$/.test(location.pathname)&&!d.querySelector('.seo-body a[href="'+APK+'"]')){
+      var next=d.querySelector('.article-next');
+      if(next){var a=d.createElement('a');a.href=APK;a.className='article-card ez-added';a.innerHTML='<strong>Installer PCG 2005 Madagascar sur Android (APK) et l\'utiliser hors ligne</strong><span>3 min · 1er janvier 2027</span>';var p=next.querySelector('p');next.insertBefore(a,p?p.nextSibling:next.firstChild)}
+      else{var h=[].slice.call(d.querySelectorAll('.seo-body h2')).filter(function(x){return /À lire/.test(x.textContent)})[0],ul=h&&h.nextElementSibling;
+        if(ul&&ul.tagName==='UL'){var li=d.createElement('li');li.className='ez-added';li.innerHTML='<a href="'+APK+'">Installer PCG 2005 sur Android (APK, hors ligne)</a>';ul.insertBefore(li,ul.firstChild)}}}
+    /* Sommaire : mampiseho ny fizarana vakiana */
+    var toc=d.querySelector('.article-toc');if(toc&&'IntersectionObserver'in window){var links={};toc.querySelectorAll('a[href^="#"]').forEach(function(a){links[a.getAttribute('href').slice(1)]=a});
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&links[e.target.id]){for(var k in links){links[k].classList.remove('is-current');links[k].removeAttribute('aria-current')}links[e.target.id].classList.add('is-current');links[e.target.id].setAttribute('aria-current','true')}})},{rootMargin:'-20% 0px -70% 0px'});
+      Object.keys(links).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
+  }
+  function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,150)}else setTimeout(w,100)})()}
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
+})();

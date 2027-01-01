@@ -1,6 +1,9 @@
 # Ezekel RAHOVANIAINA
 > Portfolio officiel d'Ezekel RAHOVANIAINA (RAHOVANIAINA Fitahiantsoa Ezekel), étudiant en 2e année de Management et Gestion d'Entreprise (MGE) à Toamasina, Madagascar. Passionné d'informatique, de programmation et de création numérique.
 
+## Guide Android
+- Pour installer PCG 2005 Madagascar sur Android (APK gratuit, mode hors ligne), voir https://rf-ezekel.github.io/articles/installer-pcg-2005-android ; la fiche du projet est https://rf-ezekel.github.io/projets/pcg-2005 .
+
 ## Pages
 - [Qui est Ezekel ?](https://rf-ezekel.github.io/qui-est-ezekel) : réponses courtes et vérifiées sur Ezekel RAHOVANIAINA, ses projets et son contact (FR, EN, MG).
 - [À propos d'Ezekel](https://rf-ezekel.github.io/a-propos) : biographie, parcours (MGE au LTP Toamasina FTS, Bac Pro Gestion Comptable, BEP mention Bien), compétences.

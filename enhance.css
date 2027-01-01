@@ -70,3 +70,11 @@ html[data-perf=low] img.ez-fade{opacity:1;transform:none;transition:none}
 html[data-perf=low] .ez-pal{backdrop-filter:none}
 @media (prefers-reduced-motion: reduce){.ez-rise{opacity:1;transform:none;transition:none}.ez-pal.is-on,.ez-zoom,.ez-zoom img{animation:none}.seo-body p a,.seo-body li a{transition:none}}
 @media (max-width:420px){.ez-find{width:30px;height:30px;margin-left:0}.seo-top .seo-back{white-space:nowrap}}
+
+/* Fanatsarana 1er janv. 2027 (andiany 2) */
+.article-toc a{transition:color .25s,padding-left .25s}
+.article-toc a.is-current{color:var(--accent,#00e5ff);font-weight:700;padding-left:4px}
+.article-toc a.is-current::before{content:"▸ ";}
+:where(.seo-page,.seo-main) :is(a,button,[tabindex]):focus-visible{outline:2px solid var(--accent,#00e5ff);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 5px rgba(var(--accent-rgb,0,229,255),.18)}
+.ez-added{animation:ez-fade .4s ease both}
+@media (prefers-reduced-motion: reduce){.article-toc a{transition:none}.ez-added{animation:none}}
