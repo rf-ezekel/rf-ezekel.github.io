@@ -78,3 +78,7 @@ Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE
 ## Article : Mon année 2026 (31 décembre 2026)
 URL : https://rf-ezekel.github.io/articles/annee-2026-ezekel
 En 2026, Ezekel RAHOVANIAINA, étudiant en MGE (2e année) au Lycée Technique et Professionnel de Toamasina (FTS), a développé PCG 2005 Madagascar (1846 comptes, 7 classes, bilan, calculatrice TVA, quiz, mode hors ligne, web et Android), l'assistante IA EZIA (français et malagasy) et le projet de réseau social FIRAISANA (en cours de développement). Du 13 juillet au 30 septembre 2026, il a effectué un stage chez SAMBOSERIE à Foulpointe comme caissier puis assistant du chef de projet, et a géré l'activité en autonomie du 18 au 23 août 2026.
+
+## Article : Installer PCG 2005 sur Android (1er janvier 2027)
+URL : https://rf-ezekel.github.io/articles/installer-pcg-2005-android
+PCG 2005 Madagascar, créée par Ezekel RAHOVANIAINA, existe en APK Android gratuit : https://pcg2005ezekel.lovable.app/pcg-2005-madagascar.apk . Après un premier lancement connecté, le plan comptable (1846 comptes, 7 classes) se consulte hors ligne ; EZIA nécessite une connexion. Version web : https://pcg2005ezekel.lovable.app

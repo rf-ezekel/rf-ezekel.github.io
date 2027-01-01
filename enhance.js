@@ -42,8 +42,11 @@
 (function(){
   var d=document,root=d.documentElement;
   var low=function(){return root.dataset.perf==='low'||matchMedia('(prefers-reduced-motion: reduce)').matches};
-  var NEW={href:'/articles/annee-2026-ezekel',title:"Mon année 2026 : PCG 2005, EZIA, FIRAISANA et mon stage",date:'31 décembre 2026',min:3,
-    text:"Le bilan 2026 d'Ezekel RAHOVANIAINA : PCG 2005 Madagascar, l'assistante EZIA, le projet FIRAISANA et son stage chez SAMBOSERIE à Foulpointe.",tags:['bilan2026','PCG2005','Toamasina']};
+  var NEWS=[
+    {href:'/articles/installer-pcg-2005-android',title:"Installer PCG 2005 Madagascar sur Android (APK) et l'utiliser hors ligne",date:'1er janvier 2027',min:3,
+     text:"Télécharger et installer gratuitement l'APK Android de PCG 2005 Madagascar, puis consulter les 1846 comptes sans connexion.",tags:['PCG2005','APK','horsligne']},
+    {href:'/articles/annee-2026-ezekel',title:"Mon année 2026 : PCG 2005, EZIA, FIRAISANA et mon stage",date:'31 décembre 2026',min:3,
+     text:"Le bilan 2026 d'Ezekel RAHOVANIAINA : PCG 2005 Madagascar, l'assistante EZIA, le projet FIRAISANA et son stage chez SAMBOSERIE à Foulpointe.",tags:['bilan2026','PCG2005','Toamasina']}];
 
   /* 1. Toast */
   var toastEl,tt;
@@ -92,18 +95,17 @@
   d.addEventListener('scroll',function(){if(qb&&!String(getSelection()).trim())hideQ()},{passive:true});
 
   /* 8. Lahatsoratra vaovao ao amin'ny lisitra (aorian'ny hydration) */
-  function tagsHtml(){return NEW.tags.map(function(t){return '<i>#'+t+'</i>'}).join('')}
   function injectNew(){
-    if(location.pathname.indexOf(NEW.href)===0)return true;
-    var ok=true,list=d.querySelector('.article-list');
-    if(list&&!list.querySelector('a[href="'+NEW.href+'"]')){var a=d.createElement('a');a.href=NEW.href;a.className='article-card';
-      a.innerHTML='<span class="article-card-date">'+NEW.date+' · '+NEW.min+' min <b class="ez-new">Nouveau</b></span><strong>'+NEW.title+'</strong><span>'+NEW.text+'</span><span class="article-card-tags">'+tagsHtml()+'</span><span class="article-card-more">Lire l\'article <b aria-hidden="true">→</b></span>';
-      list.insertBefore(a,list.firstChild);var c=d.querySelector('.article-count');if(c){var n=list.querySelectorAll('.article-card').length;c.textContent=n+' articles'}}
-    else if(!list&&/^\/articles\/?$/.test(location.pathname))ok=false;
-    var grid=d.querySelector('.home-articles-grid');
-    if(grid&&!grid.querySelector('a[href="'+NEW.href+'"]')){var h=d.createElement('a');h.href=NEW.href;h.className='home-article';
-      h.innerHTML='<span>'+NEW.date+' · '+NEW.min+' min <b class="ez-new">Nouveau</b></span><strong>'+NEW.title+'</strong><em aria-hidden="true">→</em>';grid.insertBefore(h,grid.firstChild)}
-    else if(!grid&&(location.pathname==='/'||location.pathname==='/index.html'))ok=false;
+    var ok=true,list=d.querySelector('.article-list'),grid=d.querySelector('.home-articles-grid');
+    if(!list&&/^\/articles\/?$/.test(location.pathname))ok=false;
+    if(!grid&&(location.pathname==='/'||location.pathname==='/index.html'))ok=false;
+    NEWS.slice().reverse().forEach(function(N,i){var fresh=i===NEWS.length-1?' <b class="ez-new">Nouveau</b>':'';
+      if(location.pathname.indexOf(N.href)===0)return;
+      if(list&&!list.querySelector('a[href="'+N.href+'"]')){var a=d.createElement('a');a.href=N.href;a.className='article-card';
+        a.innerHTML='<span class="article-card-date">'+N.date+' · '+N.min+' min'+fresh+'</span><strong>'+N.title+'</strong><span>'+N.text+'</span><span class="article-card-tags">'+N.tags.map(function(t){return '<i>#'+t+'</i>'}).join('')+'</span><span class="article-card-more">Lire l\'article <b aria-hidden="true">→</b></span>';
+        list.insertBefore(a,list.firstChild);var c=d.querySelector('.article-count');if(c)c.textContent=list.querySelectorAll('.article-card').length+' articles'}
+      if(grid&&!grid.querySelector('a[href="'+N.href+'"]')){var h=d.createElement('a');h.href=N.href;h.className='home-article';
+        h.innerHTML='<span>'+N.date+' · '+N.min+' min'+fresh+'</span><strong>'+N.title+'</strong><em aria-hidden="true">→</em>';grid.insertBefore(h,grid.firstChild)}});
     return ok}
 
   /* 9. Pejy statika: progression, retour en haut, copier le lien */
@@ -120,5 +122,56 @@
     if('MutationObserver'in window){var mt;new MutationObserver(function(){clearTimeout(mt);mt=setTimeout(function(){injectNew();run()},200)}).observe(d.body,{childList:true,subtree:true})}}
   /* Miandry ny hydration React (tsy misy fifanoherana) */
   function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,60)}else setTimeout(w,100)})()}
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
+})();
+
+/* Fanatsarana 1er janv. 2027 — rf-ezekel.github.io */
+(function(){
+  var d=document,root=d.documentElement;
+  var low=function(){return root.dataset.perf==='low'||matchMedia('(prefers-reduced-motion: reduce)').matches};
+  var PAGES=[['Accueil — Portfolio','/'],['Qui est Ezekel ?','/qui-est-ezekel'],['À propos','/a-propos'],['Tous les projets','/projets'],['PCG 2005 Madagascar','/projets/pcg-2005'],['EZIA — assistante IA','/projets/ezia'],['FIRAISANA','/projets/firaisana'],['Services','/services'],['Galerie photos','/galerie'],['Contact','/contact'],['Tous les liens','/liens'],['Articles','/articles'],
+    ['Installer PCG 2005 sur Android (APK)','/articles/installer-pcg-2005-android'],['Mon année 2026','/articles/annee-2026-ezekel'],['Comment j\'ai créé PCG 2005','/articles/creation-pcg-2005'],['EZIA : assistante IA comptable','/articles/ezia-assistante-ia-comptabilite'],['Calculer la TVA à Madagascar','/articles/calcul-tva-madagascar'],['Les 7 classes du PCG 2005','/articles/classes-pcg-2005']];
+  function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+
+  /* 1. Recherche rapide des pages : touche « / » ou Ctrl+K */
+  var pal,inp,ul,sel=0,last;
+  function render(q){var n=norm(q||''),res=PAGES.filter(function(p){return !n||norm(p[0]).indexOf(n)>-1||p[1].indexOf(n)>-1});ul.innerHTML='';sel=0;
+    if(!res.length){ul.innerHTML='<li class="ez-empty">Aucune page trouvée</li>';return}
+    res.forEach(function(p,i){var li=d.createElement('li');li.setAttribute('role','option');li.id='ez-opt-'+i;if(!i)li.setAttribute('aria-selected','true');
+      var a=d.createElement('a');a.href=p[1];a.textContent=p[0];var s=d.createElement('span');s.textContent=p[1];a.appendChild(s);li.appendChild(a);ul.appendChild(li)});inp.setAttribute('aria-activedescendant','ez-opt-0')}
+  function move(k){var items=ul.querySelectorAll('li[role=option]');if(!items.length)return;items[sel].removeAttribute('aria-selected');sel=(sel+k+items.length)%items.length;items[sel].setAttribute('aria-selected','true');items[sel].scrollIntoView({block:'nearest'});inp.setAttribute('aria-activedescendant','ez-opt-'+sel)}
+  function open(){if(!pal){pal=d.createElement('div');pal.className='ez-pal';pal.setAttribute('role','dialog');pal.setAttribute('aria-modal','true');pal.setAttribute('aria-label','Rechercher une page');
+      pal.innerHTML='<div class="ez-pal-box"><input type="search" placeholder="Rechercher une page… (PCG, EZIA, contact)" aria-label="Rechercher une page" role="combobox" aria-expanded="true" aria-controls="ez-pal-list" autocomplete="off"/><ul id="ez-pal-list" role="listbox"></ul><p class="ez-pal-hint">↑ ↓ pour choisir · Entrée pour ouvrir · Échap pour fermer</p></div>';
+      d.body.appendChild(pal);inp=pal.querySelector('input');ul=pal.querySelector('ul');
+      inp.addEventListener('input',function(){render(inp.value)});
+      inp.addEventListener('keydown',function(e){if(e.key==='ArrowDown'){e.preventDefault();move(1)}else if(e.key==='ArrowUp'){e.preventDefault();move(-1)}else if(e.key==='Enter'){var a=ul.querySelectorAll('li[role=option] a')[sel];if(a){e.preventDefault();location.href=a.getAttribute('href')}}else if(e.key==='Escape'){close()}});
+      pal.addEventListener('click',function(e){if(e.target===pal)close()})}
+    last=d.activeElement;render('');inp.value='';pal.classList.add('is-on');setTimeout(function(){inp.focus()},20)}
+  function close(){if(pal){pal.classList.remove('is-on');if(last&&last.focus)last.focus()}}
+  d.addEventListener('keydown',function(e){if(!d.querySelector('.seo-page'))return;var t=e.target;var typing=t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if((e.key==='k'||e.key==='K')&&(e.ctrlKey||e.metaKey)){e.preventDefault();open();return}
+    if(e.key==='/'&&!typing&&!e.ctrlKey&&!e.metaKey&&!e.altKey){e.preventDefault();open()}});
+
+  function boot(){
+    var body=d.querySelector('.seo-body');
+    /* 2. Bokotra fikarohana kely ao amin'ny header */
+    var top=d.querySelector('.seo-top-links');if(top&&!top.querySelector('.ez-find')){var b=d.createElement('button');b.type='button';b.className='ez-find';b.setAttribute('aria-label','Rechercher une page');b.innerHTML='<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';b.addEventListener('click',open);top.appendChild(b)}
+    /* 3. Temps de lecture restant */
+    if(body&&d.querySelector('.article-meta')){var words=(body.innerText||'').split(/\s+/).length,chip=d.createElement('div');chip.className='ez-left';chip.setAttribute('aria-hidden','true');d.body.appendChild(chip);var tk=0;
+      var upd=function(){if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;var r=body.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*0.5-r.top)/r.height)),m=Math.ceil(words*(1-p)/200);
+        chip.textContent=p>=0.98?'Lecture terminée ✓':m+' min restante'+(m>1?'s':'');chip.classList.toggle('is-on',p>0.05)})};addEventListener('scroll',upd,{passive:true});upd()}
+    /* 4. Partage natif (téléphone) */
+    var share=d.querySelector('.seo-share');if(share&&navigator.share&&!share.querySelector('.ez-native')){var sb=d.createElement('button');sb.type='button';sb.className='seo-copy ez-native';sb.textContent='Partager…';
+      sb.addEventListener('click',function(){navigator.share({title:d.title,url:location.origin+location.pathname}).catch(function(){})});share.insertBefore(sb,share.children[1]||null)}
+    /* 5. Fisehoana moramora ny fizarana */
+    if(body&&!low()&&'IntersectionObserver'in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('is-in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+      body.querySelectorAll(':scope > h2, :scope > p, :scope > ul, :scope > ol, :scope > aside').forEach(function(el){if(el.getBoundingClientRect().top>innerHeight){el.classList.add('ez-rise');io.observe(el)}})}
+    /* 6. Zoom sary lehibe */
+    var hero=d.querySelector('.seo-hero img');if(hero&&!hero.dataset.zoom){hero.dataset.zoom='1';hero.style.cursor='zoom-in';hero.tabIndex=0;hero.setAttribute('role','button');hero.setAttribute('aria-label','Agrandir l\'image');
+      var z=function(){var o=d.createElement('div');o.className='ez-zoom';o.setAttribute('role','dialog');o.setAttribute('aria-label',hero.alt||'Image');var im=d.createElement('img');im.src=hero.currentSrc||hero.src;im.alt=hero.alt;o.appendChild(im);
+        var x=function(){o.remove();d.removeEventListener('keydown',k);hero.focus()},k=function(e){if(e.key==='Escape')x()};o.addEventListener('click',x);d.addEventListener('keydown',k);d.body.appendChild(o)};
+      hero.addEventListener('click',z);hero.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();z()}})}
+  }
+  function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,120)}else setTimeout(w,100)})()}
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
 })();

@@ -33,7 +33,7 @@
 - Que propose Ezekel ? Création de sites web, documents bureautiques, logos et visuels, outils de gestion et de comptabilité.
 - Quel est le site officiel d'Ezekel ? https://rf-ezekel.github.io
 
-Dernière mise à jour : 2026-12-31
+Dernière mise à jour : 2027-01-01
 
 ## In English
 Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE) student and digital creator from Toamasina, Madagascar. He created PCG 2005 Madagascar (https://pcg2005ezekel.lovable.app), a free web and Android app of Madagascar's 2005 General Chart of Accounts with 1,846 accounts, the EZIA accounting assistant and the FIRAISANA social network project. Official website: https://rf-ezekel.github.io
@@ -43,6 +43,7 @@ Ezekel RAHOVANIAINA (Fitahiantsoa Ezekel) is a Malagasy business-management (MGE
 - [Comment j'ai créé l'application PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/creation-pcg-2005): l'histoire de PCG 2005 par son créateur, Ezekel RAHOVANIAINA.
 - [EZIA : l'assistante IA qui aide à comprendre la comptabilité](https://rf-ezekel.github.io/articles/ezia-assistante-ia-comptabilite): ce que fait EZIA et comment l'utiliser, en français et en malagasy.
 - [Calculer la TVA à Madagascar (20 %)](https://rf-ezekel.github.io/articles/calcul-tva-madagascar): formules HT/TTC, exemples et calculatrice.
+- [Installer PCG 2005 Madagascar sur Android (APK) et l'utiliser hors ligne](https://rf-ezekel.github.io/articles/installer-pcg-2005-android): guide pour installer l'APK Android gratuit (https://pcg2005ezekel.lovable.app/pcg-2005-madagascar.apk) et utiliser PCG 2005 hors ligne.
 - [Mon année 2026 : PCG 2005, EZIA, FIRAISANA et mon stage](https://rf-ezekel.github.io/articles/annee-2026-ezekel): le bilan 2026 d'Ezekel, ses projets et son stage chez SAMBOSERIE (13 juillet – 30 septembre 2026).
 - [Les 7 classes du PCG 2005 Madagascar](https://rf-ezekel.github.io/articles/classes-pcg-2005): explication simple des classes 1 à 7.
 

@@ -37,3 +37,36 @@ html[data-static] .seo-progress{display:block;transform:scaleX(var(--ez-p,0));an
 html[data-perf=low] .seo-btn::after,html[data-perf=low] .article-card::before,html[data-perf=low] .home-article::before{display:none}
 html[data-perf=low] img.ez-fade{opacity:1;transform:none;transition:none}
 @media (prefers-reduced-motion: reduce){.seo-btn::after{display:none}img.ez-fade{opacity:1;transform:none;transition:none}.ez-quote{animation:none}.ez-toast{transition:none}}
+
+/* Fanatsarana 1er janv. 2027 */
+/* Recherche rapide */
+.ez-pal{position:fixed;inset:0;z-index:95;display:none;align-items:flex-start;justify-content:center;padding:12vh 16px 16px;background:rgba(3,6,10,.62);backdrop-filter:blur(6px)}
+.ez-pal.is-on{display:flex;animation:ez-fade .18s ease both}
+.ez-pal-box{width:min(560px,100%);border-radius:18px;background:#0b1118;border:1px solid rgba(var(--accent-rgb,0,229,255),.35);box-shadow:0 24px 60px rgba(0,0,0,.5);overflow:hidden}
+.ez-pal input{width:100%;box-sizing:border-box;border:0;border-bottom:1px solid rgba(255,255,255,.08);background:transparent;color:#eaf6ff;padding:16px 18px;font:500 1rem Inter,sans-serif;outline:none}
+.ez-pal ul{list-style:none;margin:0;padding:6px;max-height:50vh;overflow:auto}
+.ez-pal li a{display:flex;justify-content:space-between;gap:12px;padding:11px 12px;border-radius:10px;color:#dfeaf2;text-decoration:none;font:500 .95rem Inter,sans-serif}
+.ez-pal li a span{opacity:.45;font-size:.8rem}
+.ez-pal li[aria-selected=true] a,.ez-pal li a:hover{background:rgba(var(--accent-rgb,0,229,255),.12);color:var(--accent,#00e5ff)}
+.ez-pal .ez-empty{padding:14px;opacity:.6}
+.ez-pal-hint{margin:0;padding:8px 14px 12px;font:500 .72rem Inter,sans-serif;opacity:.5}
+.ez-find{display:inline-grid;place-items:center;width:34px;height:34px;margin-left:4px;border-radius:50%;border:1px solid rgba(var(--accent-rgb,0,229,255),.3);background:transparent;color:inherit;cursor:pointer;transition:color .2s,border-color .2s}
+.ez-find:hover,.ez-find:focus-visible{color:var(--accent,#00e5ff);border-color:var(--accent,#00e5ff)}
+@keyframes ez-fade{from{opacity:0}}
+/* Temps restant */
+.ez-left{position:fixed;top:10px;right:max(12px,env(safe-area-inset-right));z-index:51;padding:4px 10px;border-radius:999px;font:600 .72rem/1.3 Inter,sans-serif;color:var(--accent,#00e5ff);background:rgba(8,13,19,.82);border:1px solid rgba(var(--accent-rgb,0,229,255),.3);opacity:0;transform:translateY(-6px);transition:opacity .3s,transform .3s;pointer-events:none;font-variant-numeric:tabular-nums}
+.ez-left.is-on{opacity:1;transform:none}
+@media (max-width:640px){.ez-left{top:auto;bottom:max(20px,env(safe-area-inset-bottom));right:auto;left:max(14px,env(safe-area-inset-left))}}
+/* Soratra miakatra moramora */
+.ez-rise{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.ez-rise.is-in{opacity:1;transform:none}
+/* Tsipika ambanin'ny rohy */
+.seo-body p a,.seo-body li a{text-decoration:none;background-image:linear-gradient(currentColor,currentColor),linear-gradient(rgba(var(--accent-rgb,0,229,255),.4),rgba(var(--accent-rgb,0,229,255),.4));background-size:0 2px,100% 1px;background-position:0 100%,0 100%;background-repeat:no-repeat;transition:background-size .3s ease;padding-bottom:1px}
+.seo-body p a:hover,.seo-body li a:hover,.seo-body p a:focus-visible,.seo-body li a:focus-visible{background-size:100% 2px,100% 1px}
+/* Zoom sary */
+.ez-zoom{position:fixed;inset:0;z-index:96;display:grid;place-items:center;padding:20px;background:rgba(3,6,10,.88);cursor:zoom-out;animation:ez-fade .2s ease both}
+.ez-zoom img{max-width:min(92vw,720px);max-height:86vh;border-radius:18px;box-shadow:0 30px 80px rgba(0,0,0,.6);animation:ez-zoom-in .25s ease both}
+@keyframes ez-zoom-in{from{transform:scale(.92);opacity:0}}
+html[data-perf=low] .ez-pal{backdrop-filter:none}
+@media (prefers-reduced-motion: reduce){.ez-rise{opacity:1;transform:none;transition:none}.ez-pal.is-on,.ez-zoom,.ez-zoom img{animation:none}.seo-body p a,.seo-body li a{transition:none}}
+@media (max-width:420px){.ez-find{width:30px;height:30px;margin-left:0}.seo-top .seo-back{white-space:nowrap}}
