@@ -43,6 +43,8 @@
   var d=document,root=d.documentElement;
   var low=function(){return root.dataset.perf==='low'||matchMedia('(prefers-reduced-motion: reduce)').matches};
   var NEWS=[
+    {href:'/articles/firaisana-reseau-social-malagasy',title:"FIRAISANA : un réseau social pensé pour les Malagasy",date:'2 janvier 2027',min:2,
+     text:"FIRAISANA veut dire « union » en malagasy : le projet de réseau social d'Ezekel RAHOVANIAINA, ses fonctionnalités prévues et où il en est.",tags:['FIRAISANA','réseausocial','Madagascar']},
     {href:'/articles/installer-pcg-2005-android',title:"Installer PCG 2005 Madagascar sur Android (APK) et l'utiliser hors ligne",date:'1er janvier 2027',min:3,
      text:"Télécharger et installer gratuitement l'APK Android de PCG 2005 Madagascar, puis consulter les 1846 comptes sans connexion.",tags:['PCG2005','APK','horsligne']},
     {href:'/articles/annee-2026-ezekel',title:"Mon année 2026 : PCG 2005, EZIA, FIRAISANA et mon stage",date:'31 décembre 2026',min:3,
@@ -192,5 +194,46 @@
       Object.keys(links).forEach(function(id){var t=d.getElementById(id);if(t)io.observe(t)})}
   }
   function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,150)}else setTimeout(w,100)})()}
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
+})();
+
+/* Fanatsarana 2 janv. 2027 */
+(function(){
+  var d=document,root=d.documentElement,LS='ez-read-v1';
+  var low=function(){return root.dataset.perf==='low'||matchMedia('(prefers-reduced-motion: reduce)').matches};
+  var ORDER=[['/articles/firaisana-reseau-social-malagasy','FIRAISANA : un réseau social pensé pour les Malagasy'],['/articles/installer-pcg-2005-android','Installer PCG 2005 sur Android (APK)'],['/articles/annee-2026-ezekel','Mon année 2026'],['/articles/ezia-assistante-ia-comptabilite','EZIA : l\'assistante IA comptable'],['/articles/calcul-tva-madagascar','Calculer la TVA à Madagascar'],['/articles/classes-pcg-2005','Les 7 classes du PCG 2005'],['/articles/creation-pcg-2005','Comment j\'ai créé PCG 2005']];
+  function readSet(){try{return JSON.parse(localStorage.getItem(LS)||'[]')}catch(e){return []}}
+  function markRead(p){try{var s=readSet();if(s.indexOf(p)<0){s.push(p);localStorage.setItem(LS,JSON.stringify(s))}}catch(e){}}
+  function path(){return location.pathname.replace(/\.html$/,'').replace(/\/$/,'')||'/'}
+  function boot(){
+    var body=d.querySelector('.seo-body'),P=path(),idx=-1;
+    ORDER.forEach(function(o,i){if(o[0]===P)idx=i});
+    /* 1. Article précédent / suivant */
+    if(idx>-1&&body&&!d.querySelector('.ez-pn')){var nav=d.createElement('nav');nav.className='ez-pn';nav.setAttribute('aria-label','Articles précédent et suivant');
+      var prev=ORDER[idx+1],next=ORDER[idx-1],h='';
+      if(prev)h+='<a class="ez-pn-prev" rel="prev" href="'+prev[0]+'"><span>← Article précédent</span><strong>'+prev[1]+'</strong></a>';
+      if(next)h+='<a class="ez-pn-next" rel="next" href="'+next[0]+'"><span>Article suivant →</span><strong>'+next[1]+'</strong></a>';
+      nav.innerHTML=h;body.appendChild(nav);
+      /* 2. Clavier ← → */
+      d.addEventListener('keydown',function(e){var t=e.target;if(e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||(t&&(t.isContentEditable||/^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))))return;if(d.querySelector('.ez-pal.is-on,.ez-zoom'))return;
+        if(e.key==='ArrowLeft'&&prev)location.href=prev[0];else if(e.key==='ArrowRight'&&next)location.href=next[0]})}
+    /* 3. Fizarana mamirapiratra rehefa tsindriana ny sommaire */
+    function flash(){var id=decodeURIComponent(location.hash.slice(1));if(!id)return;var t=d.getElementById(id);if(!t||low())return;t.classList.remove('ez-flash');void t.offsetWidth;t.classList.add('ez-flash')}
+    addEventListener('hashchange',flash);if(location.hash)setTimeout(flash,300);
+    /* 4. Lohateny kely ao amin'ny header */
+    var h1=d.querySelector('.seo-hero h1'),top=d.querySelector('.seo-top');
+    if(h1&&top&&idx>-1&&'IntersectionObserver'in window&&!top.querySelector('.ez-mini')){var mt=d.createElement('span');mt.className='ez-mini';mt.setAttribute('aria-hidden','true');mt.textContent=h1.textContent;mt.addEventListener('click',function(){scrollTo({top:0,behavior:low()?'auto':'smooth'})});
+      var logo=top.firstElementChild;top.insertBefore(mt,logo?logo.nextSibling:null);
+      new IntersectionObserver(function(es){mt.classList.toggle('is-on',!es[0].isIntersecting)}).observe(h1)}
+    /* 5. Marque « Lu » */
+    if(idx>-1&&body){var done=false,chk=function(){if(done)return;var r=body.getBoundingClientRect();if(r.bottom<innerHeight*1.15){done=true;markRead(P);removeEventListener('scroll',chk)}};addEventListener('scroll',chk,{passive:true})}
+    var rs=readSet();if(rs.length)d.querySelectorAll('a.article-card[href],a.home-article[href]').forEach(function(a){var h=a.getAttribute('href').replace(/\/$/,'');if(rs.indexOf(h)>-1&&!a.querySelector('.ez-read')){var b=d.createElement('span');b.className='ez-read';b.textContent='Lu ✓';b.setAttribute('aria-label','Déjà lu');a.appendChild(b)}});
+    /* 6. Faribolana fandrosoana amin'ny bokotra ↑ */
+    var tt=d.querySelector('.seo-totop');if(tt&&!tt.querySelector('.ez-ring')){tt.insertAdjacentHTML('beforeend','<svg class="ez-ring" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/></svg>');var c=tt.querySelector('.ez-ring circle'),L=2*Math.PI*22,tk=0;c.style.strokeDasharray=L;
+      var u=function(){if(tk)return;tk=1;requestAnimationFrame(function(){tk=0;var m=root.scrollHeight-innerHeight,p=m>0?Math.min(1,scrollY/m):0;c.style.strokeDashoffset=L*(1-p)})};addEventListener('scroll',u,{passive:true});u()}
+    /* Rohy mankany amin'ny lahatsoratra FIRAISANA */
+    if(P==='/projets/firaisana'&&body&&!body.querySelector('a[href="/articles/firaisana-reseau-social-malagasy"]')){var pp=d.createElement('p');pp.className='ez-added';pp.innerHTML='À lire : <a href="/articles/firaisana-reseau-social-malagasy">FIRAISANA : un réseau social pensé pour les Malagasy</a>';body.appendChild(pp)}
+  }
+  function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,180)}else setTimeout(w,100)})()}
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
 })();

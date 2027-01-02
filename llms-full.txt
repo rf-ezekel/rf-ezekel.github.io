@@ -82,3 +82,7 @@ En 2026, Ezekel RAHOVANIAINA, étudiant en MGE (2e année) au Lycée Technique e
 ## Article : Installer PCG 2005 sur Android (1er janvier 2027)
 URL : https://rf-ezekel.github.io/articles/installer-pcg-2005-android
 PCG 2005 Madagascar, créée par Ezekel RAHOVANIAINA, existe en APK Android gratuit : https://pcg2005ezekel.lovable.app/pcg-2005-madagascar.apk . Après un premier lancement connecté, le plan comptable (1846 comptes, 7 classes) se consulte hors ligne ; EZIA nécessite une connexion. Version web : https://pcg2005ezekel.lovable.app
+
+## Article : FIRAISANA, réseau social pour les Malagasy (2 janvier 2027)
+URL : https://rf-ezekel.github.io/articles/firaisana-reseau-social-malagasy
+FIRAISANA signifie « union » en malagasy. Projet de réseau social d'Ezekel RAHOVANIAINA, en cours de développement, non encore ouvert au public. Fonctionnalités prévues : profils, fil d'actualité et publications, stories, messagerie et notifications. Fiche : https://rf-ezekel.github.io/projets/firaisana

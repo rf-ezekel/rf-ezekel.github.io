@@ -6,7 +6,14 @@
     <atom:link href="https://rf-ezekel.github.io/feed.xml" rel="self" type="application/rss+xml" />
     <description>Les dernières mises à jour du portfolio d'Ezekel RAHOVANIAINA, créateur numérique à Toamasina, Madagascar.</description>
     <language>fr</language>
-    <lastBuildDate>Fri, 01 Jan 2027 10:00:00 +0300</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 04:00:00 +0300</lastBuildDate>
+    <item>
+      <title>FIRAISANA : un réseau social pensé pour les Malagasy</title>
+      <link>https://rf-ezekel.github.io/articles/firaisana-reseau-social-malagasy</link>
+      <guid isPermaLink="true">https://rf-ezekel.github.io/articles/firaisana-reseau-social-malagasy</guid>
+      <pubDate>Sat, 02 Jan 2027 04:00:00 +0300</pubDate>
+      <description>FIRAISANA (« union » en malagasy), le projet de réseau social d'Ezekel RAHOVANIAINA : fonctionnalités prévues et état du projet.</description>
+    </item>
     <item>
       <title>Installer PCG 2005 Madagascar sur Android (APK) et l'utiliser hors ligne</title>
       <link>https://rf-ezekel.github.io/articles/installer-pcg-2005-android</link>
