@@ -237,3 +237,24 @@
   function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,180)}else setTimeout(w,100)})()}
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
 })();
+
+/* Fanatsarana 2 janv. 2027 (andiany 2) — Écouter l'article */
+(function(){
+  var d=document,root=d.documentElement;
+  function boot(){
+    var body=d.querySelector('.seo-body'),meta=d.querySelector('.article-meta');
+    if(!body||!meta||!('speechSynthesis'in window)||d.querySelector('.ez-listen'))return;
+    var b=d.createElement('button');b.type='button';b.className='ez-listen';b.setAttribute('aria-pressed','false');b.innerHTML='<span aria-hidden="true">🔊</span> Écouter l\'article';
+    meta.appendChild(b);var on=false,ss=window.speechSynthesis;
+    function stop(){ss.cancel();on=false;b.setAttribute('aria-pressed','false');b.classList.remove('is-on');b.innerHTML='<span aria-hidden="true">🔊</span> Écouter l\'article'}
+    b.addEventListener('click',function(){if(on){stop();return}
+      var parts=[];var h1=d.querySelector('.seo-hero h1');if(h1)parts.push(h1.textContent);
+      body.querySelectorAll(':scope > h2, :scope > p:not(.article-meta), :scope > ul:not(.article-tags) > li, :scope > ol > li').forEach(function(el){var t=el.textContent.replace(/#$/,'').trim();if(t)parts.push(t)});
+      ss.cancel();var voices=ss.getVoices(),fr=voices.filter(function(v){return /^fr/i.test(v.lang)})[0];
+      parts.forEach(function(t,i){var u=new SpeechSynthesisUtterance(t);u.lang='fr-FR';if(fr)u.voice=fr;u.rate=1;if(i===parts.length-1)u.onend=stop;ss.speak(u)});
+      on=true;b.setAttribute('aria-pressed','true');b.classList.add('is-on');b.innerHTML='<span aria-hidden="true">■</span> Arrêter la lecture'});
+    addEventListener('pagehide',function(){ss.cancel()});
+  }
+  function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,200)}else setTimeout(w,100)})()}
+  if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
+})();

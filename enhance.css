@@ -100,3 +100,19 @@ html[data-perf=low] .ez-pal{backdrop-filter:none}
 @keyframes ez-bar{from{transform:scaleX(0)}}
 html[data-perf=low] .seo-hero h1::after,html[data-perf=low] .ez-flash{animation:none}
 @media (prefers-reduced-motion: reduce){.seo-hero h1::after,.ez-flash{animation:none}.ez-pn a,.ez-mini,.ez-ring circle{transition:none}}
+
+/* Fanatsarana 2 janv. 2027 (andiany 2) */
+@view-transition{navigation:auto}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+@media (prefers-reduced-motion: reduce){@view-transition{navigation:none}}
+html[data-perf=low]::view-transition-old(root),html[data-perf=low]::view-transition-new(root){animation:none}
+.article-card,.home-article{transition:border-color .25s,transform .25s,box-shadow .25s}
+.article-card:hover,.home-article:hover{transform:translateY(-3px);box-shadow:0 12px 30px rgba(0,0,0,.28),0 0 0 1px rgba(var(--accent-rgb,0,229,255),.25)}
+.article-card:hover .article-card-more b,.home-article:hover em{transform:translateX(5px)}
+.home-article em{display:inline-block;transition:transform .25s}
+.ez-listen{margin-left:auto;display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:999px;border:1px solid rgba(var(--accent-rgb,0,229,255),.35);background:transparent;color:var(--accent,#00e5ff);font:600 .78rem Inter,sans-serif;cursor:pointer;transition:background .2s}
+.ez-listen:hover,.ez-listen.is-on{background:rgba(var(--accent-rgb,0,229,255),.12)}
+.ez-listen.is-on span{animation:ez-pulse 1s ease-in-out infinite}
+@keyframes ez-pulse{50%{opacity:.35}}
+html[data-perf=low] .article-card:hover,html[data-perf=low] .home-article:hover{transform:none;box-shadow:none}
+@media (prefers-reduced-motion: reduce){.article-card,.home-article,.home-article em{transition:none}.article-card:hover,.home-article:hover{transform:none}.ez-listen.is-on span{animation:none}}
