@@ -1,3 +1,8 @@
+/* Miandry ny hydratation React vao manomboka (2 janv. 2027): manakana ny hadisoana React #418 */
+(function(){
+  function hasFiber(el){if(!el)return false;for(var k in el){if(k.indexOf('__reactFiber')===0)return true}return false}
+  function hydrated(){var f=document.querySelectorAll('footer');var last=f.length?f[f.length-1]:null;if(!last){var b=document.body&&document.body.lastElementChild;last=b}return hasFiber(last)&&hasFiber(last.lastElementChild||last)}
+  function run(){
 /* Fanatsarana 29 déc. 2026 — rf-ezekel.github.io */
 (function(){
   var low=function(){return document.documentElement.dataset.perf==='low'||matchMedia('(prefers-reduced-motion: reduce)').matches};
@@ -257,4 +262,8 @@
   }
   function whenReady(){var n=0;(function w(){if(root.hasAttribute('data-static')||!window.$_TSR||n++>60){setTimeout(boot,200)}else setTimeout(w,100)})()}
   if(d.readyState==='loading')d.addEventListener('DOMContentLoaded',whenReady);else whenReady();
+})();
+
+  }
+  var t0=Date.now();(function w(){if(hydrated()||Date.now()-t0>6000){requestAnimationFrame(function(){setTimeout(run,60)})}else setTimeout(w,50)})();
 })();
